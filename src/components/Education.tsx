@@ -15,8 +15,8 @@ const Education = () => {
     {
       degree: "Bachelors Degree in Science",
       school: "Shree Kanhaiyalal Manikchand Mahila P.G. College",
-      duration: "2020 - 2025",
-      Aggregate: "70%",
+      duration: "2020 - 2023",
+      Aggregate: "61%",
       description: "Concentration in Data analytics & Mathematics. Coursework focused on statistical modeling and Science studies.",
       coursework: ["statistics", "Probability", "Science", "Combinatorics", "Python"]
     }
